@@ -1,4 +1,4 @@
-# 👋 Hi, I'm building with AI
+# 👋 السلام عليكم, I'm building with AI
 
 🇩🇿 From Algeria, building faceless AI tools and open-source projects — mostly from my phone.
 
